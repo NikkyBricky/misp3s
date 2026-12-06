@@ -5,7 +5,7 @@
 int64_t TimeMeter::Impl::now() {
 	LARGE_INTEGER f;
         QueryPerformanceFrequency(&f);
-        freq = f.QuadPart;
+        const auto freq = f.QuadPart;
     
         LARGE_INTEGER t;
         QueryPerformanceCounter(&t);
