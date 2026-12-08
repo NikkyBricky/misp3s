@@ -1,9 +1,9 @@
 #include "time_meter.h"
 
 #include <algorithm>
-#include <cstddef>
 #include <functional>
 #include <iostream>
+#include <stddef.h>
 #include <vector>
 
 double measureTime(const std::function<void(std::vector<int>&)>& operation, std::vector<int>& values) {
@@ -20,7 +20,7 @@ void transformValues(std::vector<int>& values, const std::function<int(int)>& op
 
 void printResult(const char* label, double seconds, const std::vector<int>& values) {
     std::cout << label << ": " << seconds << " s\n";
-    for (std::size_t i = 0; i < values.size(); ++i){
+    for (size_t i = 0; i < values.size(); ++i){
         if (i != 0){
             std::cout << ' ';
         }

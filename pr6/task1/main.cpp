@@ -1,8 +1,8 @@
 #include <algorithm>
-#include <cstddef>
 #include <fstream>
 #include <iostream>
 #include <iterator>
+#include <stddef.h>
 #include <vector>
 
 void printValues(const std::vector<int>& values) {
@@ -28,8 +28,8 @@ int main(int argc, char* argv[]) {
     }
 
     std::vector<int> values;
-    const auto size = static_cast<std::size_t>(count);
-    for (std::size_t i = 0; i < size; ++i){
+    const auto size = static_cast<size_t>(count);
+    for (size_t i = 0; i < size; ++i){
         int value;
         if (!(input >> value)){
             std::cerr << "Cannot read array element\n";
